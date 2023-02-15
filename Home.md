@@ -1,6 +1,6 @@
 Cura Plugin for Exporting Settings to an HTML file. It creates a new tool Button that allows you to save all of the settings to an HTML file for review/sharing. 
 
-![Menu](https://github.com/5axes/CuraHtmlDoc/blob/master/help/menu.png)
+![Menu](https://github.com/5axes/CuraHtmlDoc/blob/main/images/menu.png)
 
 # Auto Save
 
