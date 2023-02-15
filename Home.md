@@ -2,6 +2,6 @@ Cura Plugin for Exporting Settings to an HTML file. It creates a new tool Button
 
 ![Menu](https://github.com/5axes/CuraHtmlDoc/blob/main/images/menu.png)
 
-# Auto Save
+# Auto save
 
 The option Auta save allows you to generate the HTML file each time you export an Gcode file. In this case the name of the HTML file is the name of your Project in Cura and the location depends on the folder you used the last time you manually saved an HTML file.
